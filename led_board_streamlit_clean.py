@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # Streamlit setup
-st.set_page_config(page_title="LED Message Board", layout="wide")
+st.set_page_config(page_title="PCMB", layout="wide")
 st.markdown("<h1 style='text-align:center; color:#f9ed32;'>LED MESSAGE BOARD</h1>", unsafe_allow_html=True)
 
 # Input
@@ -87,3 +87,4 @@ def render_led_message(message):
 
 # Run
 render_led_message(message)
+
